@@ -73,7 +73,7 @@ Tapline gives AI agents live, structured data from public web pages. You connect
 | --- | --- |
 | YouTube | Transcripts, video metadata, comments and replies, search, channels, channel videos, playlists, formats, heatmaps |
 | TikTok | Profiles, videos, transcripts, comments, followers, sounds, search results, trends |
-| Instagram | Profiles, posts, reels, comments, highlights, account search, topic search |
+| Instagram | Profiles, posts, reels, comments, highlights, account and post search, topic search |
 | X (Twitter) | Profiles, recent posts, single posts, Communities |
 | LinkedIn | Profiles, people search, company pages, posts, post transcripts, job search, job listings, ads |
 | Facebook | Public pages, posts, photos, videos, comments, groups, events |
