@@ -73,9 +73,9 @@ Tapline gives AI agents live, structured data from public web pages. You connect
 | --- | --- |
 | YouTube | Transcripts, video metadata, comments and replies, search, channels, channel videos, playlists, formats, heatmaps |
 | TikTok | Profiles, videos, transcripts, comments, followers, sounds, search results, trends |
-| Instagram | Profiles, posts, reels, comments, highlights, topic search |
+| Instagram | Profiles, posts, reels, comments, highlights, account search, topic search |
 | X (Twitter) | Profiles, recent posts, single posts, Communities |
-| LinkedIn | Profiles, company pages, posts, post transcripts, job search, job listings |
+| LinkedIn | Profiles, people search, company pages, posts, post transcripts, job search, job listings, ads |
 | Facebook | Public pages, posts, photos, videos, comments, groups, events |
 | Facebook Ad Library | Ads, ad versions, advertisers, audiences, political ad reports |
 | Facebook Marketplace | Search, category listings, full listings with photos, rentals |
@@ -239,10 +239,12 @@ When you sign in, Tapline creates an API key named "MCP connector" in your accou
 - Get the transcript of this YouTube video and summarise it in 5 points: `<url>`
 - Find Airbnb listings in Lisbon for next weekend for 2 adults. List the 5 cheapest with their rating.
 - Summarise the latest posts of this Instagram profile: `<handle>`
+- Find food bloggers in Lisbon on Instagram with their follower counts.
 - Find specialty coffee shops in Lisbon rated 4.5 or higher. Show the top 5.
 - Get the Google Maps reviews of `<place>` and group the complaints by topic.
 - Show the price history, tax records and comparable homes for this Zillow property: `<url>`
 - Get the LinkedIn company page of `<company>` and its latest posts.
+- Find heads of data at fintechs in London on LinkedIn.
 - Search LinkedIn jobs for "data engineer" in Berlin and list the companies that are hiring.
 - Which ads does `<brand>` run in the Facebook Ad Library right now?
 - Get the transcript of this TikTok video and list the products it mentions: `<url>`
